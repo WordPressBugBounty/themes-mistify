@@ -440,12 +440,8 @@ add_action( 'after_switch_theme', 'kubio_onboarding_init' );
 Hooks::prefixed_add_filter(
 	'translations',
 	function( $translations ) {
-        if( MistifyTheme\SiteLeadsThemeKit\SiteLeads::show_install_siteleads_recommendation()) {
-            $description = MistifyTheme\SiteLeadsThemeKit\SiteLeads::getEnableAllThemeFeatureDescriptionText();
-            $translations['customize_preview_overlay_message'] = $description;
-        } else {
-            $translations['customize_preview_overlay_message']  = __( 'These features are part of the Kubio Page Builder plugin. Using them will install the plugin.', 'mistify' );
-        }	$translations['customize_preview_overlay_button_1'] = __( 'Edit this section', 'mistify' );
+		$translations['customize_preview_overlay_message']  = __( 'These features are part of the Kubio Page Builder plugin. Using them will install the plugin.', 'mistify' );
+		$translations['customize_preview_overlay_button_1'] = __( 'Edit this section', 'mistify' );
 		$translations['customize_preview_overlay_button_2'] = __( 'Replace this section', 'mistify' );
 
 		return $translations;

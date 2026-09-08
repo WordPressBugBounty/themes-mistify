@@ -2,7 +2,6 @@
 
 use ColibriWP\Theme\Translations;
 use Kubio\Theme\Theme;
-use MistifyTheme\SiteLeadsThemeKit\SiteLeads;
 
 wp_localize_script(
 	get_template() . '-page-info',
@@ -84,7 +83,7 @@ wp_localize_script(
 						</div>
 					</div>
                     <div>
-                        <?php echo SiteLeads::getInstallCompanioNoticeDescriptionInWPAdminWithSiteLeadsCheck() // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped?>
+                        <p class="description large-text"><?php Translations::escHtmlE( 'start_with_a_front_page_plugin_info' ); ?></p>
                     </div>
 				</div>
 			</div>
